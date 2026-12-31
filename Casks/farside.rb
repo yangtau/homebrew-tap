@@ -7,7 +7,7 @@ cask "farside" do
   desc "Remote desktop client for Apple Screen Sharing, RDP and VNC"
   homepage "https://github.com/yangtau/release"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Farside.app"
 end
