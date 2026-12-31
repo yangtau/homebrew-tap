@@ -1,6 +1,6 @@
 cask "farside" do
-  version "2.1.0,202612310305"
-  sha256 "cd1d1fec8d0fe99916fd502d3cb53758a85a13f34ab4e1441a68bf8bb3228986"
+  version "2.2.0,202612310755"
+  sha256 "b0b16b37d358ce85494297f7b32120586ef6eae582ca6d2b25504530067942de"
 
   url "https://github.com/yangtau/release/releases/download/farside-#{version.csv.first}-#{version.csv.second}/Farside-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Farside"
